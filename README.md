@@ -4,7 +4,9 @@ A retrieval-augmented question-answering system over US financial laws and regul
 
 Built as an internship project. This README describes what the project does, how it is put together, and, just as importantly, what it does not do yet.
 
-<!-- Add screenshots here, e.g. ![UI](docs/ui.png) -->
+![Answer with citations and verification](docs/ui.png)
+
+*Example: an answer with inline citations, a verification score and the cited source chunk.*
 
 ---
 
