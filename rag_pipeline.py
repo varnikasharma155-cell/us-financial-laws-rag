@@ -81,7 +81,13 @@ class RagPipeline:
         
         logger.info("Connecting to Chroma DB")
         chroma_path = chromadb.PersistentClient(path=os.getenv("CHROMA_PATH", "./chroma_db"))
-        self.collection = chroma_path.get_collection("us_financial_laws")
+        try:
+            self.collection = chroma_path.get_collection("us_financial_laws")
+        except Exception as e:
+            raise RuntimeError(
+                "ChromaDB collection not found. Run `python download_data.py` first "
+                "and set CHROMA_PATH=./chroma_db in your .env."
+            ) from e
         logger.info("Connected to chroma DB successfully")
         logger.info(f"Total Records in the collection: {self.collection.count():,}")
         
