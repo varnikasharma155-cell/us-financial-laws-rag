@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.vscode/
+*.pkl
+*.npy
+scrapy.log
+data/raw/
+chroma_db/
+
+pre_push_check.py
+fix_paths.py

@@ -1,0 +1,60 @@
+COMMODITIES — FULL CHUNK REFERENCE
+This file lists every chunk for this industry, exactly as embedded.
+==========================================================================================
+
+[82174] CHUNK ID       : COMMODITIES_008_S001_C001
+    INDUSTRY        : Commodities
+    DOCUMENT TYPE   : Law  (record_type: law_section)
+    LAW/REGULATION  : Grain Futures Trading Act of 1922
+    CATEGORY        : General Commodities
+    OFFICIAL CITATION: 7 U.S.C. § 6
+    SOURCE URL      : None
+    TEXT:
+    of this Act.
+Sec . 6. Any board of trade desiring to be designated a “contract Contract market.
+Applications for des-
+market” shall make application to the Secretary of Agriculture for ignations as.
+such designation and accompany the same with a showing that it
+complies with the above conditions, and with a sufficient assurance
+that it will continue to comply with the above requirements.
+Commission author-
+(a) A commission composed of the Secretary of Agriculture, the ized to suspend, etc.,
+Secretary of Commerce, and the Attorney General is authorized to boards violating re-
+quirements.
+suspend for a period not to exceed six months or to revoke the desig-
+nation of any board of trade as a “contract market” upon a showing
+that such board of trade has failed or is failing to comply with any of
+the above requirements or is not enforcing its rules of government
+made a condition of its designation as set forth in
+------------------------------------------------------------------------------------------
+
+[82175] CHUNK ID       : COMMODITIES_008_S001_AMEND
+    INDUSTRY        : Commodities
+    DOCUMENT TYPE   : Law  (record_type: amendment_history)
+    LAW/REGULATION  : Grain Futures Trading Act of 1922
+    CATEGORY        : General Commodities
+    OFFICIAL CITATION: 7 U.S.C. § 6
+    SOURCE URL      : None
+    TEXT:
+    Amendment history of Grain Futures Trading Act of 1922: Revision of Delegations of Authority (1995-11-08) 60 FR 56392 | Further Definition of “Swap Dealer,” “Security-Based Swap Dealer,” “Major Swap Participant,” “Major Security-Based Swap Participant” and “Eligible Contract Participant” (2012-05-23) 77 FR 30596 | The Safer Affordable Fuel-Efficient (SAFE) Vehicles Rule for Model Years 2021-2026 Passenger Cars and Light Trucks (2020-04-30) 85 FR 24174 | Transparency in Poultry Grower Contracting and Tournaments (2023-11-28) 88 FR 83210 | Inclusive Competition and Market Integrity Under the Packers and Stockyards Act (2024-03-06) 89 FR 16092
+------------------------------------------------------------------------------------------
+
+[82176] CHUNK ID       : COMMODITIES_008_S002_C001
+    INDUSTRY        : Commodities
+    DOCUMENT TYPE   : Law  (record_type: law_section)
+    LAW/REGULATION  : Grain Futures Trading Act of 1922
+    CATEGORY        : General Commodities
+    OFFICIAL CITATION: 7 U.S.C. § 5
+    SOURCE URL      : None
+    TEXT:
+    Such
+suspension or revocation shall only be after a notice to the officers of
+the board of trade affected and upon a hearing: Provided, That such Provisos.
+Action conclusive if
+suspension or revocation shall be final and conclusive unless within no appeal filed in circuit
+coart of appeals to set
+fifteen days after such suspension or revocation by the said commis- aside, etc.
+sion such board of trade appeals to the circuit court of appeals for
+the circuit in which it has its principal place of business by filing
+with the clerk of such court a written petition praying that the order
+of the said commission be set aside or modified in the manner stated
